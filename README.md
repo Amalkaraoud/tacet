@@ -39,7 +39,7 @@ python tools/run_scenarios.py      # reference output for the six scenarios
 python experiments/run_experiments.py && python experiments/e2_bio.py
 ```
 
-On Wokwi: open the ready-made [live project](https://wokwi.com/projects/480877116153590785) (press ▶), or create a *MicroPython ESP32* project, copy the files of `wokwi/` (including
+On Wokwi: open the ready-made [live project](https://wokwi.com/projects/480877116153590785), or create a *MicroPython ESP32* project, copy the files of `wokwi/` (including
 `diagram.json`), press Play, then type `d` in the serial console (or press D on the keypad) to step
 through scenarios S1–S6. See `docs/WOKWI_GUIDE.md`.
 
