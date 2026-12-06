@@ -1,3 +1,17 @@
+# TACET
+
+Simulated ESP32 prototype exploring duress-aware authorization and constant-rate messaging.
+
+## Portfolio overview
+
+**Problem.** TACET explores how an embedded authorization terminal can respond when an operator is under duress.
+
+**Implementation.** A MicroPython terminal communicates with a simulated control center. The repository includes protocol logic and a scenario runner.
+
+**Evidence and scope.** Evidence includes host tests, Wokwi scenarios and synthetic experiments. Conclusions apply to the documented threat model and simulation.
+
+---
+
 # TACET — Coercion-aware authorisation over a covert, constant-rate link
 
 [![Interactive demo](https://img.shields.io/badge/🌐_Interactive_demo-GitHub_Pages-46e0d0?style=for-the-badge)](https://amalkaraoud.github.io/tacet/) [![Open the live simulation on Wokwi](https://img.shields.io/badge/▶_Run_it_on-Wokwi-1f6feb?style=for-the-badge)](https://wokwi.com/projects/480877116153590785)
