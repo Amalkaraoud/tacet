@@ -19,9 +19,8 @@ Simulated ESP32 prototype exploring duress-aware authorization and constant-rate
 **Interactive web demo (scenarios S1–S6, wire view):** [https://amalkaraoud.github.io/tacet/](https://amalkaraoud.github.io/tacet/)  
 **Live simulation (opens the working project, not a blank one):** [https://wokwi.com/projects/480877116153590785](https://wokwi.com/projects/480877116153590785)
 
-> *tacet* (Latin): "it is silent". A MicroPython terminal that lets two operators authorise an
-> irreversible order (a wire transfer, a command release) **even when one of them is being forced**,
-> without the coercer — or a network eavesdropper — being able to tell.
+> *tacet* (Latin): "it is silent". This MicroPython prototype simulates two-person
+> authorization under duress and tests what is observable in the documented scenarios.
 
 Author: **Amal Karaoud** · Defensive security only.
 
