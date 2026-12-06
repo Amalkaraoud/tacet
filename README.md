@@ -67,4 +67,4 @@ tools/      scenario runner, figures docs/        architecture, threat model, re
 
 ## Licence
 
-MIT — see `LICENSE`.
+All Rights Reserved — see [LICENSE](LICENSE). Prior written authorization is required for reuse of original work owned by Amal Karaoud. Third-party rights and previously granted licenses remain unaffected.
