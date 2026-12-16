@@ -1,6 +1,12 @@
+<div align="center">
+
 # TACET
 
 Simulated ESP32 prototype exploring duress-aware authorization and constant-rate messaging.
+
+[![Interactive demo](https://img.shields.io/badge/🌐_Interactive_demo-GitHub_Pages-334155)](https://amalkaraoud.github.io/tacet/) [![Open the live simulation on Wokwi](https://img.shields.io/badge/▶_Run_it_on-Wokwi-334155)](https://wokwi.com/projects/480877116153590785)
+
+</div>
 
 ## Portfolio overview
 
@@ -12,9 +18,7 @@ Simulated ESP32 prototype exploring duress-aware authorization and constant-rate
 
 ---
 
-# TACET — Coercion-aware authorisation over a covert, constant-rate link
-
-[![Interactive demo](https://img.shields.io/badge/🌐_Interactive_demo-GitHub_Pages-46e0d0?style=for-the-badge)](https://amalkaraoud.github.io/tacet/) [![Open the live simulation on Wokwi](https://img.shields.io/badge/▶_Run_it_on-Wokwi-1f6feb?style=for-the-badge)](https://wokwi.com/projects/480877116153590785)
+## TACET — Coercion-aware authorisation over a covert, constant-rate link
 
 **Interactive web demo (scenarios S1–S6, wire view):** [https://amalkaraoud.github.io/tacet/](https://amalkaraoud.github.io/tacet/)  
 **Live simulation (opens the working project, not a blank one):** [https://wokwi.com/projects/480877116153590785](https://wokwi.com/projects/480877116153590785)
