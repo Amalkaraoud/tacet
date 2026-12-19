@@ -84,4 +84,5 @@ tools/      scenario runner, figures docs/        architecture, threat model, re
 
 ## Licence
 
-All Rights Reserved — see [LICENSE](LICENSE). Prior written authorization is required for reuse of original work owned by Amal Karaoud. Third-party rights and previously granted licenses remain unaffected.
+Copyright 2026 Amal Karaoud. Licensed under the [Apache License 2.0](LICENSE).
+See [NOTICE](NOTICE) for attribution.
